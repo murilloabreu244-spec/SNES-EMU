@@ -1,2 +1,0 @@
-# SNES-EMU
-SNES Emulator 
